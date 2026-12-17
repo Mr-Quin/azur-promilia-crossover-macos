@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/rosetta-nop.patch
+!/setup.sh
+!/launch.sh
+!/smoke.c
